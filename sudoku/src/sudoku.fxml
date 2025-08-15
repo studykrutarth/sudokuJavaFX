@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="SudokuController"
+      spacing="10" alignment="CENTER">
+
+    <GridPane fx:id="gridPane" hgap="5" vgap="5"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="solveButton" text="Solve Puzzle"/>
+        <Button fx:id="newPuzzleButton" text="New Puzzle"/>
+    </HBox>
+
+</VBox>
